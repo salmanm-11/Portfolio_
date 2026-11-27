@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary-glow: #00E5FF;
+    --secondary-glow: #8B5CF6;
+    --accent-blue: #3B82F6;
+    --bg-dark: #030510;
+    --card-dark: #080D22;
+  }
+
+  body {
+    background-color: #030510;
+    color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  code, pre, .font-mono, .font-jetbrains {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.font-space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-jetbrains {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.glass-panel {
+  background: rgba(10, 16, 40, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(0, 229, 255, 0.35);
+  box-shadow: 0 12px 35px -10px rgba(0, 229, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.text-primary-glow {
+  color: #00E5FF;
+}
+
+.text-secondary-glow {
+  color: #8B5CF6;
+}
+
+.text-accent-blue {
+  color: #3B82F6;
+}
+
+.bg-primary-glow {
+  background-color: #00E5FF;
+}
+
+.bg-secondary-glow {
+  background-color: #8B5CF6;
+}
+
+.border-primary-glow {
+  border-color: #00E5FF;
+}
+
+.border-secondary-glow {
+  border-color: #8B5CF6;
+}
+
+/* 3D Flip Styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #030510;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
